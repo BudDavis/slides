@@ -143,29 +143,28 @@ Object-Oriented concepts (abstraction, encapsulation, inheritance, polymorphism)
 - *Language Requirements:* Use only programming constraints and C++ features that have been covered in class for homework, project, and assessments.
 - *AI Policy:* Ye shall not clank anything related to this course.
 - *Late Policy:* Work is not accepted late.
-- *TextBook / Lecture:* The two are not synchronized.  Be prepared to 'move around' in the text book as the topics are presented in lecture.
 - *Linux:* The assessments, project, and homework must be done on a linux system.  The compiler used will be g++, the C++ std version will be g++17.
 #pagebreak()
 = Tentative Schedule
 #table(
-  columns: (auto, 1fr, 2fr, auto, 1.5fr),
+  columns: (auto, 1fr, 2fr, auto, auto),
   inset: 6pt,
   align: (center, left, left, left),
   fill: (_, row) => if row == 0 { rgb("#1a365d").lighten(85%) } else if calc.odd(row) { luma(250) } else { none },
   stroke: 0.5pt + luma(180),
   [*Week*], [*Dates*], [*Topics*],[*Reading*], [*Due*],
-  [1], [Jan 11 - 13], [Mechanics, Into C++], [], [],
-  [2], [Jan 18 - 20], [Holiday, Classes, Constructors], [], [],
-  [3], [Jan 25 – 27], [Functions, Pointers, References],[], [Lab 1 Due],
-  [4], [Feb  1 –  3], [1st Assessment, Inheritance],[], [],
-  [5], [Feb  8 – 10], [Object Oriented Design, Function Templates],[x], [],
-  [6], [Feb 15 – 17], [Class Templates, Using the STL],[x], [],
-  [8], [Mar  1 –  3], [xxx, 2nd Assessment],[x],  [Lab 2 Due],
-  [9], [Mar 15 – 17], [],[x], [],
+  [1], [Jan 11 - 13], [Intro to C++], [Losponiso Ch1, p3-29], [],
+  [2], [Jan 18 - 20], [Holiday, Types], [], [],
+  [3], [Jan 25 – 27], [Reference Types],[], [Lab 1 Due],
+  [4], [Feb  1 –  3], [1st Assessment, Object Life Cycle],[], [],
+  [5], [Feb  8 – 10], [Runtime Polymorphism],[x], [],
+  [6], [Feb 15 – 17], [Compile Time Polymorphism],[x], [],
+  [8], [Mar  1 –  3], [2nd Assessment],[x],  [Lab 2 Due],
+  [9], [Mar 15 – 17], [Expressions, Statements, Functions],[x], [],
   [10], [Mar 22 – 24], [],[x], [],
-  [11], [Mar 29 – 31], [],[x], [Lab 3 Due],
-  [12], [Apr 5 – 7], [xxx, 3rd Assessment], [x],[],
-  [13], [Apr 12 – 14], [],[x], [],
+  [11], [Mar 29 – 31], [Smart Pointers],[Lospinzop ch ch11, p341-p367], [Lab 3 Due],
+  [12], [Apr 5 – 7], [gtkmm, 3rd Assessment], [x],[],
+  [13], [Apr 12 – 14], [gtkmm],[x], [],
   [14], [Apr 19 – 21], [Designing Larger Programs, Using C++ in Embedded],[x], [Lab 4 Due],
   [15], [Apr 26 ], [4th Assessment], [],[Project Due],
 )

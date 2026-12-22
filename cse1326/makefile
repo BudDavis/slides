@@ -1,6 +1,6 @@
 
 
-all: cse1326_01.pdf cse1326_02.pdf
+all: cse1326_01.pdf cse1326_02.pdf syllabus.pdf
 
 
 #.SUFFIXES: .typ .pdf

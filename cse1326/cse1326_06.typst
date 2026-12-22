@@ -1,0 +1,84 @@
+#import "@preview/touying:0.8.1": *
+#import themes.university: *
+#import "@preview/codly:2.0.0" as codly
+#import "@preview/fletcher:0.6.0" as fletcher: node, edge
+
+// 1. Configure Codly for clean C++ code blocks & diffs
+#show: codly.theme("github-light")
+#show raw.where(block: true): codly.new
+
+// 2. Bind Fletcher diagrams to Touying animations
+#let fletcher-diagram = touying-reduce.with(fletcher)
+
+// 3. Configure University Theme
+#show: university-theme.with(
+  aspect-ratio: "16-9",
+  // Uncomment the line below to generate flattened PDF handouts for students:
+  // config-common(handout: true),
+  config-info(
+    title: [Object-Oriented Programming in C++],
+    subtitle: [Lecture 04: RAII, Smart Pointers & Memory Safety],
+    author: [Prof. Name],
+    date: datetime.today(),
+    institution: [Department of Computer Science],
+  ),
+)
+
+#title-slide()
+
+== Outline <touying:hidden>
+#components.adaptive-columns(outline(title: none, indent: 1em))
+
+= Memory Management & RAII
+
+== Stack vs. Heap Allocation
+#slide(composer: (1.1fr, 1fr))[
+  - **Automatic (Stack):** Destroyed automatically when leaving scope (`{ ... }`).
+  - **Dynamic (Heap):** Allocated via `new` / `std::make_unique`; outlives local scope.
+  #pause
+  - **RAII Rule:** Tie every heap resource to a stack-allocated owner object.
+][
+  #fletcher-diagram(
+    node-stroke: 1pt,
+    edge-stroke: 1pt,
+    node((0, 0), [*Stack Frame*\ `ptr` (0x7ffd...)], fill: blue.lighten(85%), corner-radius: 4pt),
+    pause,
+    node((0, 1.8), [*Heap Memory*\ `Course` object], fill: green.lighten(85%), corner-radius: 4pt),
+    edge((0, 0), (0, 1.8), "->", label: [owns], label-side: left),
+  )
+]
+
+== Legacy C++ vs. Modern C++ (RAII)
+Use `diff-cpp` in Codly to show students how to refactor raw pointers safely:
+
+```diff-cpp
+ void process_roster() {
+-    Course* c = new Course("CSE-1325");
++    auto c = std::make_unique<Course>("CSE-1325");
+     c->enroll("Alice");
+-    delete c; // Leaks if enroll() throws!
+ }
+```
+
+== Step-by-Step Code Walkthrough
+#slide(composer: (1.2fr, 1fr))[
+  ```cpp
+  #include <memory>
+  #include <vector>
+
+  class Classroom {
+      std::vector<std::unique_ptr<Student>> roster_;
+  public:
+      void add(std::unique_ptr<Student> s) {
+          roster_.push_back(std::move(s));
+      }
+  };
+  ```
+][
+  - **Line 5:** `std::vector` manages contiguous storage of smart pointers.
+  #pause
+  - **Line 7:** Passing `unique_ptr` by value signals an **ownership transfer**.
+  #pause
+  - **Line 8:** `std::move` casts `s` to an rvalue reference (no deep copy).
+]
+

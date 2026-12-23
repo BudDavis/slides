@@ -1,6 +1,11 @@
 
 
-all: cse1326_01.pdf cse1326_02.pdf syllabus.pdf
+all: Compile_Time_Polymorphism.pdf \
+     Effective_C++.pdf Expressions_Statements_Functions.pdf \
+     Intro_To_C++.pdf Object_Life_Cycle.pdf \
+     Reference_Types.pdf Runtime_Polymorphism.pdf \
+     Smart_Pointers.pdf Types.pdf gtkmm.pdf
+
 
 
 #.SUFFIXES: .typ .pdf
@@ -9,6 +14,6 @@ all: cse1326_01.pdf cse1326_02.pdf syllabus.pdf
 	typst compile $< $@
 
 
-clean:
+clean: 
 	rm -f *.pdf
 

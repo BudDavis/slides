@@ -17,8 +17,8 @@
   // config-common(handout: true),
   config-info(
     title: [Object-Oriented Programming in C++],
-    subtitle: [Lecture 04: RAII, Smart Pointers & Memory Safety],
-    author: [Prof. Name],
+    subtitle: [Introduction to C++],
+    author: [Mr. Bud Davis],
     date: datetime.today(),
     institution: [Department of Computer Science],
   ),
@@ -26,59 +26,40 @@
 
 #title-slide()
 
-== Outline <touying:hidden>
-#components.adaptive-columns(outline(title: none, indent: 1em))
+//== Outline <touying:hidden>
+// #components.adaptive-columns(outline(title: none, indent: 1em))
 
-= Memory Management & RAII
+= Focus On Writing Code
+=== Expected to do the readings before class
+== Use the computer, not google, and not a clanker
+== Reference materials will be provided.  And should be used
 
-== Stack vs. Heap Allocation
-#slide(composer: (1.1fr, 1fr))[
-  - **Automatic (Stack):** Destroyed automatically when leaving scope (`{ ... }`).
-  - **Dynamic (Heap):** Allocated via `new` / `std::make_unique`; outlives local scope.
-  #pause
-  - **RAII Rule:** Tie every heap resource to a stack-allocated owner object.
-][
-  #fletcher-diagram(
-    node-stroke: 1pt,
-    edge-stroke: 1pt,
-    node((0, 0), [*Stack Frame*\ `ptr` (0x7ffd...)], fill: blue.lighten(85%), corner-radius: 4pt),
-    pause,
-    node((0, 1.8), [*Heap Memory*\ `Course` object], fill: green.lighten(85%), corner-radius: 4pt),
-    edge((0, 0), (0, 1.8), "->", label: [owns], label-side: left),
-  )
-]
+= The Unix Style File System
 
-== Legacy C++ vs. Modern C++ (RAII)
-Use `diff-cpp` in Codly to show students how to refactor raw pointers safely:
+= Bash Commands You Need to Know
 
-```diff-cpp
- void process_roster() {
--    Course* c = new Course("CSE-1325");
-+    auto c = std::make_unique<Course>("CSE-1325");
-     c->enroll("Alice");
--    delete c; // Leaks if enroll() throws!
- }
-```
+= Setting Up Your Development Environment
 
-== Step-by-Step Code Walkthrough
-#slide(composer: (1.2fr, 1fr))[
-  ```cpp
-  #include <memory>
-  #include <vector>
+= Editing Files
 
-  class Classroom {
-      std::vector<std::unique_ptr<Student>> roster_;
-  public:
-      void add(std::unique_ptr<Student> s) {
-          roster_.push_back(std::move(s));
-      }
-  };
-  ```
-][
-  - **Line 5:** `std::vector` manages contiguous storage of smart pointers.
-  #pause
-  - **Line 7:** Passing `unique_ptr` by value signals an **ownership transfer**.
-  #pause
-  - **Line 8:** `std::move` casts `s` to an rvalue reference (no deep copy).
-]
+= The Compilation Process
+
+= The Basics Of Make
+
+= Error Messages
+
+= Using A Debugger
+
+= Essentials Of A C++ Program
+
+
+= Simple Output
+
+== printf
+
+== cout
+
+= Use std::string
+
+== Pretend it is magic
 

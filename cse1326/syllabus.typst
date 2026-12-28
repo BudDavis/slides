@@ -119,6 +119,40 @@ Object-Oriented concepts (abstraction, encapsulation, inheritance, polymorphism)
 
 - Lambda / anonymous functions 
 
+
+Specific Objectives (CSAB CpE Model Curriculum) 
+
+- Demonstrate knowledge of fundamental data structures, their uses, and tradeoffs among them. 
+
+- Demonstrate the use of high quality program libraries for building and searching data structures. 
+
+- Explain what a hash table is, why it is useful, and the role that collision avoidance and resolution play. 
+
+- Explain what a binary search tree is and why maintaining balance has impact on algorithm performance. 
+
+- Solve problems using library functions for standard data structures (linked lists, sorted arrays, trees, and hash tables) including insertion, deletion, searching and sorting (rather than implementing the algorithm from scratch) 
+
+- Describe the concept of recursion and give examples of its use. 
+
+- Explain the relationship between iteration and recursion. 
+
+- Identify the base case and the general case of a recursively defined problem. 
+
+- Itemize possible problems that can occur at run-time because of employing recursion in programs. 
+
+- Decompose a problem domain into classes of objects having related state (data members) and behavior (methods). 
+
+- Contrast and contrast method overloading and overriding and illustrate with examples. 
+
+- State the benefits and disadvantages of compile-time vs. runtime method binding. 
+
+- Employ a modeling language (such as UML) to illustrate a simple class hierarchy with subclass structure that allows re-use of code for different subclasses. 
+
+- Explain mechanisms for disambiguation of function invocation when method names are overridden or overloaded. 
+
+- Explain the concepts of information hiding, coupling and cohesion, and data abstraction as they relate to object-oriented design 
+
+ 
 == Required Texts
 - C++ crash course: a fast-paced introduction / Josh Lospinoso. First edition. | San Francisco, CA : No Starch Press, Inc., \[2019\] \$55.19 
 - https://github.com/federico-busato/Modern-CPP-Programming 

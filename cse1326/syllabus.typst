@@ -34,7 +34,7 @@
 #align(center)[
   #text(size: 18pt, weight: "bold")[CS1326: Object Oriented Programming in C++] \
   #v(0.2em)
-  #text(size: 11pt, fill: luma(80))[Department of Computer Science and Engineering • Spring 2027]
+  #text(size: 11pt, fill: luma(80))[UT Arlington - Department of Computer Science and Engineering • Spring 2027]
 ]
 
 #v(0.5em)

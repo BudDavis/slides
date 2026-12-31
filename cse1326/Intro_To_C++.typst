@@ -20,39 +20,161 @@
     subtitle: [Introduction to C++],
     author: [Mr. Bud Davis],
     date: datetime.today(),
-    institution: [Department of Computer Science],
+    institution: [UT Arlington - Department of Computer Science],
   ),
 )
 
 #title-slide()
 
 //== Outline <touying:hidden>
-// #components.adaptive-columns(outline(title: none, indent: 1em))
+//#components.adaptive-columns(outline(title: none, indent: 1em))
 
-= Focus On Writing Code
-=== Expected to do the readings before class
-== Use the computer, not google, and not a clanker
-== Reference materials will be provided.  And should be used
+= Introduction
+- The focus of this course is writing C++ code
+- Target is C++ Version 17
+- Running under Linux
+= Expectations
+- Complete the Readings before class
+- Gain proficiency in the linux envoronment
+- Use the provided reference materials, do not memorize everything
+- Use the computer, not google, and not a clanker
 
-= The Unix Style File System
+= The Unix (Style) File System
+A file is a collection of bytes.
+
+Every file has at least 1 name.
+
+Files are collected into file systems.
+
+To access a file, you need either an absolute or a relative access path. 
+
+A '.' means the current directory (more on this later)
+
+A '..' means the parent directory
+
+The root is a '/'
+#pagebreak()
+#image("fileSystem.png",height:85%)🤖
+#pagebreak()
+
+Files can be hidden, they start with a '.'
+
+Files have permissions and limits (more on this later).
+
+Spaces and special characters are allowed in a file name, but they are considered impolite.
+
+Special characters can be escaped with a backslash '\'
+
+A '/' separates the directory name from the file name (or another directory).
 
 = Bash Commands You Need to Know
+Less than a dozen commands will be all you need 99% of the time.
 
+In this course, use bash.  
+
+Don't make life more difficult just because you are using a Mac or some other off brand operating system./S
+
+To see which shell you are using
+
+```bash
+[bdavis@techbro:~/work/slides/cse1326]$ echo $SHELL
+/run/current-system/sw/bin/bash
+
+```
+To run a bash shell, just enter "bash"
+ 
+ 
+ #pagebreak()
+- Tab Completion
+This is a superpower.  Enter the first couple of characters and then hit the tab key.
+If what you have typed in so far is unambiguous, the shell will complete the command.
+
+If it is ambiguous, either type in more characters or hit the tab key again.  This will show you the options..
+#pagebreak()
+- pwd, cwd, popd, pushd
+#pagebreak()
+- ls 
+#pagebreak()
+(this is not really a bash command, rather it is a program that you can run from bash..)
+- tar
+#pagebreak()
+- cp
+#pagebreak()
+- cat
+#pagebreak()
+- grep
+#pagebreak()
+- file
+#pagebreak()
+- hexdump
+#pagebreak()
+- find
+#pagebreak()
+- man
+ 
 = Setting Up Your Development Environment
+Make a directory for the project | homework | thing
 
+If the problem deserves it divide the program into directories as needed
+
+Inside that directory, create a directory for the includes ('call it "includes").
+
+Optional, only put the includes in that directory that are needed by source files in other directories.
+
+This is the essence of 'software design', it will be re-visited again and again during this semester.
+
+#pagebreak()
+- workflow
+
+Edit the files with whatever editor you like (VSCode, vim, nano, emacs, sublime text)
+
+Determine the required compilations with make.
+
+Compile with g++ and link with ld.
+
+Run them from the bash shell.
+
+#pagebreak()
+
+- Notes
+
+Other than demonstrating a concept, there is no place for 1 file programs.  
+
+Is an exam demonstrating a concept? yes.
+
+Is an in-class example demonstrating a concept?  yes.
+
+Is 'real work' demonstrating a concept?  No.
+
+What directories exist in your source tree, the naming of files, and the contents of files are the fundamental tools of abstraction used in C++ programming.  
+
+#pagebreak()
 = Editing Files
-
+#pagebreak()
 = The Compilation Process
-
+#pagebreak()
 = The Basics Of Make
-
+#pagebreak()
 = Error Messages
+C++ is the king of compiler error messages.  (Note:  Rust is gaining fast)
 
+Understanding where the error comes from in the compilation process will give you a clearer path to resolving the issue.
+
+- Errors from the C Pre Processor
+
+- Errors from the C++ compiler
+
+- Errors from the liner (ld)
+
+- Runtime Errors
+
+#pagebreak()
 = Using A Debugger
 
+#pagebreak()
 = Essentials Of A C++ Program
 
-
+#pagebreak()
 = Simple Output
 
 == printf

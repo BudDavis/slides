@@ -72,7 +72,7 @@ Less than a dozen commands will be all you need 99% of the time.
 
 In this course, use bash.  
 
-Don't make life more difficult just because you are using a Mac or some other off brand operating system./S
+Don't make life more difficult just because you are using a Mac or some other off brand operating system.
 
 To see which shell you are using
 
@@ -152,6 +152,7 @@ What directories exist in your source tree, the naming of files, and the content
 = Editing Files
 #pagebreak()
 = The Compilation Process
+#image("compilation.png",height:85%)🤖
 #pagebreak()
 = The Basics Of Make
 #pagebreak()
@@ -173,6 +174,35 @@ Understanding where the error comes from in the compilation process will give yo
 
 #pagebreak()
 = Essentials Of A C++ Program
+Objectives:
+- Give students enough C++ they can start on the first homework
+- Initially, treat C++ as C with a C++ compiler
+-- Get's students programming immediately!
+-- C is a subset of C++, except for a rather short list of exceptions
+
+#pagebreak()
+Every C++ program must have:
+- A function called main() with 2 arguments (int argc, char\* argv[]) 
+- A return statement. (not strictly required, but it should be)
+#pagebreak()
+Every C++ program will probably have:
+- include files that provide access to system / library routines
+-- there is a difference between "" and <>. "" is used for local includes, <> is used for system includes
+--- system includes come from /usr/include .  And a few other places (compiler dependent)
+-- although compilers are notorious for not caring and just 'figuring things out'
+- Most common needed include files in the beginning
+
+#pagebreak()
+Compilation:
+
+- g++ -Wall -std=gnu++17 -g progname.cpp -o progname
+
+Execution:
+- ./progname
+
+
+#pagebreak()
+
 
 #pagebreak()
 = Simple Output

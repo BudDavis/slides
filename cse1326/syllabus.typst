@@ -120,7 +120,7 @@ Object-Oriented concepts (abstraction, encapsulation, inheritance, polymorphism)
 - Lambda / anonymous functions 
 
 
-Specific Objectives (CSAB CpE Model Curriculum) 
+= Specific Objectives (CSAB CpE Model Curriculum) 
 
 - Demonstrate knowledge of fundamental data structures, their uses, and tradeoffs among them. 
 
@@ -158,6 +158,7 @@ Specific Objectives (CSAB CpE Model Curriculum)
 - https://github.com/federico-busato/Modern-CPP-Programming 
 - https://cppreference.com/  
 - Laptop Computer, x86_64, capable of booting a debian live USB-A storage device.
+#pagebreak()
 = Grading Breakdown
 #table(
   columns: (2fr, 1fr, 3fr),
@@ -166,14 +167,26 @@ Specific Objectives (CSAB CpE Model Curriculum)
   fill: (_, row) => if row == 0 { rgb("#1a365d").lighten(85%) } else { none },
   stroke: 0.5pt + luma(180),
   [*Component*], [*Weight*], [*Details*],
-  [Programming Labs(4)], [5%], [hands-on coding exercises],
+  [Programming Labs(4)], [5%], [Hands-on coding exercises],
   [Programming Assessments(4)], [80%], [Hands on programming done without internet access],
   [Semester Project], [5%], [Due last week of the semester],
   [Attendance], [10%], [Canvas A+Attendance. Bring your ID to class for random audits],
 )
-
+= Course Grades
+#table(
+  columns: (2fr, 1fr, 3fr),
+  inset: 7pt,
+  align: (left, center, left),
+  fill: (_, row) => if row == 0 { rgb("#1a365d").lighten(85%) } else { none },
+  stroke: 0.5pt + luma(180),
+  [*Score*], [*Letter Grade*], [*Details*],
+  [90% -100%], [A], [Excellent],
+  [80% - 90%], [B], [Good],
+  [70% - 80%], [C], [Satisfactory],
+  [60% - 70%], [D], [Poor],
+)
 = Course Policies
-- *Academic Integrity:* All code submitted must be your own. Automated similarity checking (MOSS) will be run on all programming submissions.
+- *Academic Integrity:* All code submitted must be your own. Automated similarity checking (MOSS) will be run on all programming submissions. The instructors penalty for any substantiated academic integrity issues is failure of the course with a grade of F.
 - *Language Requirements:* Use only programming constraints and C++ features that have been covered in class for homework, project, and assessments.
 - *AI Policy:* Ye shall not clank anything related to this course.
 - *Late Policy:* Work is not accepted late.
@@ -187,7 +200,7 @@ Specific Objectives (CSAB CpE Model Curriculum)
   fill: (_, row) => if row == 0 { rgb("#1a365d").lighten(85%) } else if calc.odd(row) { luma(250) } else { none },
   stroke: 0.5pt + luma(180),
   [*Week*], [*Dates*], [*Topics*],[*Reading*], [*Due*],
-  [1], [Jan 11 - 13], [Intro to C++], [Ch1, p3-29], [],
+  [1], [Jan 11 - 13], [Intro to C++], [Ch1 p3-29], [],
   [2], [Jan 18 - 20], [Types], [Ch2 p31-65], [],
   [3], [Jan 25 – 27], [Reference Types],[Ch3 p67-88], [Lab 1],
   [4], [Feb  1 –  3], [Object Life Cycle],[Ch4 p89-130], [Assessment 1 (M)],
